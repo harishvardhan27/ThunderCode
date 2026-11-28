@@ -41,7 +41,7 @@ An intelligent coding assistant built with **Streamlit**, **FastAPI**, and **Lan
 2. **Set up environment**
    ```bash
    # Create .env file with your API key
-   echo GEMINI_API_KEY=your_api_key_here > .env
+   cp .env.example .env   # then paste your key; .env is git-ignored
    ```
 
 3. **Install dependencies**
@@ -93,7 +93,7 @@ agentic/
 ├── streamlit_frontend.py   # Streamlit UI with modern styling
 ├── requirements_full.txt   # Python dependencies
 ├── run_chatbot.bat        # Easy startup script
-├── .env                   # Environment variables
+├── .env.example           # Copy to .env and add your key (never commit .env)
 └── README.md              # This file
 ```
 
